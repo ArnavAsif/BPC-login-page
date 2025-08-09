@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPC - Advanced Petroleum Data Management Portal</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- Background Universe -->
+    <div class="bg-universe">
+        <!-- Animated Stars -->
+        <div class="stars-field" id="starsField"></div>
+        
+        <!-- Oil Waves -->
+        <div class="oil-waves"></div>
+        
+        <!-- Floating Molecules -->
+        <div class="molecule" style="top: 20%; left: 20%; animation-delay: 0s;"></div>
+        <div class="molecule" style="top: 60%; left: 75%; animation-delay: 5s;"></div>
+        <div class="molecule" style="top: 80%; left: 15%; animation-delay: 10s;"></div>
+        
+        <!-- Advanced Geometric Shapes -->
+        <div class="geometric-shape shape-hexagon"></div>
+        <div class="geometric-shape shape-diamond"></div>
+        <div class="geometric-shape shape-triangle"></div>
+        
+        <!-- Industrial Complex -->
+        <div class="industrial-complex oil-platform"></div>
+        <div class="industrial-complex refinery-mega"></div>
+        
+        <!-- Pipeline Network -->
+        <div class="pipeline-network">
+            <div class="pipeline pipeline-main"></div>
+            <div class="pipeline pipeline-secondary"></div>
+            <div class="pipeline pipeline-tertiary"></div>
+        </div>
+        
+        <!-- Data Visualization -->
+        <div class="data-visualization">
+            <div class="data-stream" id="dataStream"></div>
+        </div>
+        
+        <!-- Particle System -->
+        <div class="particle-system" id="particleSystem"></div>
+    </div>
+
+    <!-- Main Holographic Interface -->
+    <div class="holographic-interface">
+        <div class="interface-container">
+            <!-- Brand Hologram Section -->
+            <div class="brand-hologram">
+                <div class="hologram-projector">
+                    <div class="hologram-base"></div>
+                    <div class="hologram-content">
+                        <div class="brand-logo-3d">BPC</div>
+                        <h1 class="hologram-title">BPC</h1>
+                        <h2 class="hologram-subtitle">G-to-G Negotiation Data Management System</h2>
+                        <p class="hologram-description">
+                            Advanced quantum-enhanced platform for petroleum product negotiations, 
+                            featuring AI-driven analytics, real-time data streaming, and 
+                            next-generation decision-making algorithms.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quantum Login Portal -->
+            <div class="quantum-portal">
+                <div class="portal-ring"></div>
+                <div class="login-quantum-card">
+                    <div class="quantum-alert" id="alertMessage"></div>
+                    
+                    <div class="quantum-header">
+                        <h2 class="access-portal-title">Quantum Access Portal</h2>
+                        <p class="quantum-subtitle">Neural Authentication Required</p>
+                    </div>
+                    
+                    <form id="quantumLoginForm">
+                        <div class="quantum-form-group">
+                            <label class="quantum-label" for="quantumUsername">Agent Identifier</label>
+                            <div class="quantum-input-container">
+                                <input type="text" id="quantumUsername" class="quantum-input" 
+                                       placeholder="Enter neural ID" required autocomplete="username">
+                                <span class="quantum-icon">👁️</span>
+                                <div class="quantum-input-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="quantum-form-group">
+                            <label class="quantum-label" for="quantumPassword">Quantum Key</label>
+                            <div class="quantum-input-container">
+                                <input type="password" id="quantumPassword" class="quantum-input" 
+                                       placeholder="Enter quantum signature" required autocomplete="current-password">
+                                <span class="quantum-icon">🔮</span>
+                                <div class="quantum-input-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="quantum-login-btn" id="quantumLoginBtn">
+                            <span class="quantum-spinner" id="quantumSpinner"></span>
+                            <span id="quantumBtnText">Initialize Portal</span>
+                        </button>
+                        
+                        <div class="security-footer">
+                            <a href="#" class="forgot-link" id="quantumForgot">Neural Recovery Protocol</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+    
+</body>
+</html>
